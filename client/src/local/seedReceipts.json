@@ -1,0 +1,905 @@
+[
+  {
+    "accessKey": "31261103083231001680652170000361931171764212",
+    "uf": "MG",
+    "rawQrUrl": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml?p=31261103083231001680652170000361931171764212|2|1|1|43BDAFA23685E7E53942BEFD7467EC6561BFA80A",
+    "sourceType": "sefaz",
+    "store": {
+      "cnpj": "03.083.231/0016-80",
+      "name": "(11)CEMA-CENTRAL MINEIRA ATACADISTA LTDA",
+      "tradeName": "Villefort",
+      "address": "Avenida Brigadeiro Eduardo Gomes, 2400 - Gloria - Belo Horizonte - MG",
+      "city": "Belo Horizonte",
+      "state": "MG"
+    },
+    "issuedAt": "2026-11-24T19:40:46",
+    "totalAmount": 1053.77,
+    "discountAmount": 0,
+    "netAmount": 1053.77,
+    "itemsCount": 74,
+    "paymentMethod": "Não informado",
+    "items": [
+      {
+        "itemIndex": 1,
+        "code": "1",
+        "description": "LAVA ROUPAS LIQ UAU GL 5L ROSAS SEDUCAO",
+        "quantity": 1,
+        "unit": "GL",
+        "unitPrice": 41.9,
+        "totalPrice": 41.9
+      },
+      {
+        "itemIndex": 2,
+        "code": "2",
+        "description": "DETERG LIQ YPE GL 5L CLEAR",
+        "quantity": 1,
+        "unit": "GL",
+        "unitPrice": 21.9,
+        "totalPrice": 21.9
+      },
+      {
+        "itemIndex": 3,
+        "code": "3",
+        "description": "TIRA MANCHAS GEL VANISH REFIL 1,2L M USO C WHITE",
+        "quantity": 1,
+        "unit": "SC",
+        "unitPrice": 26.9,
+        "totalPrice": 26.9
+      },
+      {
+        "itemIndex": 4,
+        "code": "4",
+        "description": "AMAC ROUPAS YPE FR 2L INTENSO AZUL",
+        "quantity": 1,
+        "unit": "FR",
+        "unitPrice": 7.8,
+        "totalPrice": 7.8
+      },
+      {
+        "itemIndex": 5,
+        "code": "5",
+        "description": "PAPEL HIG MILI MAX FD 60M L+P- 12UN NEUTRO",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 37.9,
+        "totalPrice": 37.9
+      },
+      {
+        "itemIndex": 6,
+        "code": "6",
+        "description": "TOALHA PAPEL MILI G CHEEF 200F UN",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 9.9,
+        "totalPrice": 9.9
+      },
+      {
+        "itemIndex": 7,
+        "code": "7",
+        "description": "SAB HIDRAT FARNESE 180G AVEIA",
+        "quantity": 2,
+        "unit": "UN",
+        "unitPrice": 3.99,
+        "totalPrice": 7.98
+      },
+      {
+        "itemIndex": 8,
+        "code": "8",
+        "description": "SAB HIDRAT FARNESE 180G AVEIA",
+        "quantity": 3,
+        "unit": "UN",
+        "unitPrice": 3.99,
+        "totalPrice": 11.97
+      },
+      {
+        "itemIndex": 9,
+        "code": "9",
+        "description": "SH ELSEVE FR 400ML OLEO EXT NUTRI",
+        "quantity": 1,
+        "unit": "FR",
+        "unitPrice": 31.9,
+        "totalPrice": 31.9
+      },
+      {
+        "itemIndex": 10,
+        "code": "10",
+        "description": "SABAO BR MINUANO GLIC 160G NEUTRO",
+        "quantity": 1,
+        "unit": "BR",
+        "unitPrice": 3.3,
+        "totalPrice": 3.3
+      },
+      {
+        "itemIndex": 11,
+        "code": "11",
+        "description": "ODORIZ REF GLADE OF ESP LT 260ML FRESCOR AGUAS",
+        "quantity": 1,
+        "unit": "LT",
+        "unitPrice": 33.9,
+        "totalPrice": 33.9
+      },
+      {
+        "itemIndex": 12,
+        "code": "12",
+        "description": "CR DENTAL COLGATE T AC 180G MENTA",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 8.49,
+        "totalPrice": 8.49
+      },
+      {
+        "itemIndex": 13,
+        "code": "13",
+        "description": "SACO LIXO PIA/BAN BAGLIXO 100UN BCO",
+        "quantity": 2,
+        "unit": "PC",
+        "unitPrice": 9.9,
+        "totalPrice": 19.8
+      },
+      {
+        "itemIndex": 14,
+        "code": "14",
+        "description": "LIMP CIF CREM LIMPEZA MILAG 450ML FLORAL",
+        "quantity": 1,
+        "unit": "FR",
+        "unitPrice": 16.48,
+        "totalPrice": 16.48
+      },
+      {
+        "itemIndex": 15,
+        "code": "15",
+        "description": "SABAO BR MINUANO GLIC 160G NEUTRO",
+        "quantity": 1,
+        "unit": "BR",
+        "unitPrice": 3.3,
+        "totalPrice": 3.3
+      },
+      {
+        "itemIndex": 16,
+        "code": "16",
+        "description": "ALGODAO HIDROF TOPZ L+P- 100UN DISCO",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 18.98,
+        "totalPrice": 18.98
+      },
+      {
+        "itemIndex": 17,
+        "code": "17",
+        "description": "SACO LIXO BAGLIXO REFOR 100L 25UN",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 21.9,
+        "totalPrice": 21.9
+      },
+      {
+        "itemIndex": 18,
+        "code": "18",
+        "description": "CR DENTAL COLGATE T AC 180G MENTA",
+        "quantity": 3,
+        "unit": "UN",
+        "unitPrice": 8.49,
+        "totalPrice": 25.47
+      },
+      {
+        "itemIndex": 19,
+        "code": "19",
+        "description": "ESC DENTAL SORRISO FRESH 5UN",
+        "quantity": 1,
+        "unit": "CJ",
+        "unitPrice": 23.9,
+        "totalPrice": 23.9
+      },
+      {
+        "itemIndex": 20,
+        "code": "20",
+        "description": "PAO VALE SOL 42,4 INTEG 400G CAST NOZES",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 15.39,
+        "totalPrice": 15.39
+      },
+      {
+        "itemIndex": 21,
+        "code": "21",
+        "description": "PACOQUITA QUAD STA HELENA DP 8X18G ZERO ACUCAR",
+        "quantity": 1,
+        "unit": "DP",
+        "unitPrice": 15.99,
+        "totalPrice": 15.99
+      },
+      {
+        "itemIndex": 22,
+        "code": "22",
+        "description": "PASSATA RUSTICA PREDILECTA SC 300G",
+        "quantity": 3,
+        "unit": "SC",
+        "unitPrice": 2.98,
+        "totalPrice": 8.94
+      },
+      {
+        "itemIndex": 23,
+        "code": "23",
+        "description": "PASSATA RUSTICA PREDILECTA SC 300G",
+        "quantity": 1,
+        "unit": "SC",
+        "unitPrice": 2.98,
+        "totalPrice": 2.98
+      },
+      {
+        "itemIndex": 24,
+        "code": "24",
+        "description": "KETCHUP BONARE GOURMET FR 390G ZERO",
+        "quantity": 1,
+        "unit": "FR",
+        "unitPrice": 8.98,
+        "totalPrice": 8.98
+      },
+      {
+        "itemIndex": 25,
+        "code": "25",
+        "description": "MOLHO BRANCO PREDILECTA SC 240G",
+        "quantity": 1,
+        "unit": "SC",
+        "unitPrice": 5.49,
+        "totalPrice": 5.49
+      },
+      {
+        "itemIndex": 26,
+        "code": "26",
+        "description": "SAL REFINADO SALMONETE PC 1kg",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 1.89,
+        "totalPrice": 1.89
+      },
+      {
+        "itemIndex": 27,
+        "code": "27",
+        "description": "REQ CREM ITAMBE PT 400G Z LAC",
+        "quantity": 1,
+        "unit": "PT",
+        "unitPrice": 16.98,
+        "totalPrice": 16.98
+      },
+      {
+        "itemIndex": 28,
+        "code": "28",
+        "description": "BEB LAC PARMALAT FIT 23G TP 250ML MORANGO",
+        "quantity": 3,
+        "unit": "TP",
+        "unitPrice": 6.68,
+        "totalPrice": 20.04
+      },
+      {
+        "itemIndex": 29,
+        "code": "29",
+        "description": "BEB LAC ITAMBE PROTEIN 15G 250ML CHOC",
+        "quantity": 5,
+        "unit": "TP",
+        "unitPrice": 5.68,
+        "totalPrice": 28.4
+      },
+      {
+        "itemIndex": 30,
+        "code": "30",
+        "description": "IOG LIQ BATAVO PENSE ZERO 1150G MOR",
+        "quantity": 1,
+        "unit": "GF",
+        "unitPrice": 15.2,
+        "totalPrice": 15.2
+      },
+      {
+        "itemIndex": 31,
+        "code": "31",
+        "description": "FARINHA AVEIA QUAKER CX 165G",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 5.48,
+        "totalPrice": 5.48
+      },
+      {
+        "itemIndex": 32,
+        "code": "32",
+        "description": "MAC ESPAG STA AMALIA SPE 500G Z GLU",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 7.28,
+        "totalPrice": 7.28
+      },
+      {
+        "itemIndex": 33,
+        "code": "33",
+        "description": "MAC PENNE STA AMALIA SPEC 500G Z/GLUT",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 7.48,
+        "totalPrice": 7.48
+      },
+      {
+        "itemIndex": 34,
+        "code": "34",
+        "description": "FARINHA PANKO FLOCADA PACHA PC 200G",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 7.98,
+        "totalPrice": 7.98
+      },
+      {
+        "itemIndex": 35,
+        "code": "35",
+        "description": "ERVILHA PACHA PC 500G",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 7.95,
+        "totalPrice": 7.95
+      },
+      {
+        "itemIndex": 36,
+        "code": "36",
+        "description": "LENTILHA PACHA PC 500G",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 12.98,
+        "totalPrice": 12.98
+      },
+      {
+        "itemIndex": 37,
+        "code": "37",
+        "description": "GRAO BICO PACHA PC 500G",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 8.69,
+        "totalPrice": 8.69
+      },
+      {
+        "itemIndex": 38,
+        "code": "38",
+        "description": "MILHO VERDE MINAS MAIS LT 170G",
+        "quantity": 2,
+        "unit": "LT",
+        "unitPrice": 2.98,
+        "totalPrice": 5.96
+      },
+      {
+        "itemIndex": 39,
+        "code": "39",
+        "description": "FARINHA TRIGO BOA SORTE PC 1kg TRAD",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 4.29,
+        "totalPrice": 4.29
+      },
+      {
+        "itemIndex": 40,
+        "code": "40",
+        "description": "FEIJAO CARIOCA CAMIL T1 PC 1kg",
+        "quantity": 2,
+        "unit": "PC",
+        "unitPrice": 7.49,
+        "totalPrice": 14.98
+      },
+      {
+        "itemIndex": 41,
+        "code": "41",
+        "description": "CAFE SOLUVEL 3 CORACOES SC 40G LIOF LIOFILIZADO",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 11.98,
+        "totalPrice": 11.98
+      },
+      {
+        "itemIndex": 42,
+        "code": "42",
+        "description": "LEITE PO ITAMBE 300G DESNAT Z LAC",
+        "quantity": 1,
+        "unit": "SC",
+        "unitPrice": 18.68,
+        "totalPrice": 18.68
+      },
+      {
+        "itemIndex": 43,
+        "code": "43",
+        "description": "QUEIJO MUSS P ALEGRE FAT 150G Z/LAC",
+        "quantity": 3,
+        "unit": "BD",
+        "unitPrice": 8.99,
+        "totalPrice": 26.97
+      },
+      {
+        "itemIndex": 44,
+        "code": "44",
+        "description": "AVEIA FLOCOS PACHA PC 500G",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 8.99,
+        "totalPrice": 8.99
+      },
+      {
+        "itemIndex": 45,
+        "code": "45",
+        "description": "MAIONESE HELLMANNS SQZ SUPREME 330G",
+        "quantity": 1,
+        "unit": "FR",
+        "unitPrice": 13.89,
+        "totalPrice": 13.89
+      },
+      {
+        "itemIndex": 46,
+        "code": "46",
+        "description": "MASSA ALHO CASA D ALHO ROXO PT 500G",
+        "quantity": 1,
+        "unit": "PT",
+        "unitPrice": 10.98,
+        "totalPrice": 10.98
+      },
+      {
+        "itemIndex": 47,
+        "code": "47",
+        "description": "CR LEITE PIRACANJUBA 200G ZERO LAC",
+        "quantity": 5,
+        "unit": "TP",
+        "unitPrice": 4.28,
+        "totalPrice": 21.4
+      },
+      {
+        "itemIndex": 48,
+        "code": "48",
+        "description": "MOLHO MADEIRA PREDILECTA SC 300G",
+        "quantity": 1,
+        "unit": "SC",
+        "unitPrice": 4.58,
+        "totalPrice": 4.58
+      },
+      {
+        "itemIndex": 49,
+        "code": "49",
+        "description": "LUVA NITRILICA DESC NOBRE M 100UN PRETA",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 46.55,
+        "totalPrice": 46.55
+      },
+      {
+        "itemIndex": 50,
+        "code": "50",
+        "description": "CHOC WAFER TRENTO 29G DARK",
+        "quantity": 3,
+        "unit": "UN",
+        "unitPrice": 1.99,
+        "totalPrice": 5.97
+      },
+      {
+        "itemIndex": 51,
+        "code": "51",
+        "description": "ATUM SOLIDO GOMES COSTA LT 170G NATURAL",
+        "quantity": 3,
+        "unit": "LT",
+        "unitPrice": 9.98,
+        "totalPrice": 29.94
+      },
+      {
+        "itemIndex": 52,
+        "code": "52",
+        "description": "FRUTAS VERM CONG ORIGINAL FOOD 400G",
+        "quantity": 3,
+        "unit": "PC",
+        "unitPrice": 19.9,
+        "totalPrice": 59.7
+      },
+      {
+        "itemIndex": 53,
+        "code": "53",
+        "description": "QUEIJO MUSS P ALEGRE FAT 150G Z/LAC",
+        "quantity": 1,
+        "unit": "BD",
+        "unitPrice": 8.99,
+        "totalPrice": 8.99
+      },
+      {
+        "itemIndex": 54,
+        "code": "54",
+        "description": "MANTEIGA ITAMBE Z LAC PT 200G",
+        "quantity": 1,
+        "unit": "PT",
+        "unitPrice": 12.98,
+        "totalPrice": 12.98
+      },
+      {
+        "itemIndex": 55,
+        "code": "55",
+        "description": "ARROZ AGULH CODISUL LT1 PC 5kg",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 20.9,
+        "totalPrice": 20.9
+      },
+      {
+        "itemIndex": 56,
+        "code": "56",
+        "description": "LIMAO TAITI kg",
+        "quantity": 1.138,
+        "unit": "KG",
+        "unitPrice": 6.98,
+        "totalPrice": 7.94
+      },
+      {
+        "itemIndex": 57,
+        "code": "57",
+        "description": "ABOBORA ITALIANA kg",
+        "quantity": 1.788,
+        "unit": "KG",
+        "unitPrice": 4.98,
+        "totalPrice": 8.9
+      },
+      {
+        "itemIndex": 58,
+        "code": "58",
+        "description": "ABOBORA ITALIANA kg",
+        "quantity": 1.184,
+        "unit": "KG",
+        "unitPrice": 4.98,
+        "totalPrice": 5.9
+      },
+      {
+        "itemIndex": 59,
+        "code": "59",
+        "description": "CENOURA VERMELHA kg",
+        "quantity": 1.492,
+        "unit": "KG",
+        "unitPrice": 3.98,
+        "totalPrice": 5.94
+      },
+      {
+        "itemIndex": 60,
+        "code": "60",
+        "description": "VAGEM NECTAR BD 200G",
+        "quantity": 1,
+        "unit": "BD",
+        "unitPrice": 10.29,
+        "totalPrice": 10.29
+      },
+      {
+        "itemIndex": 61,
+        "code": "61",
+        "description": "BERINJELA kg",
+        "quantity": 1.45,
+        "unit": "KG",
+        "unitPrice": 5.89,
+        "totalPrice": 8.54
+      },
+      {
+        "itemIndex": 62,
+        "code": "62",
+        "description": "BROCOLIS NINJA UN",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 7.98,
+        "totalPrice": 7.98
+      },
+      {
+        "itemIndex": 63,
+        "code": "63",
+        "description": "INHAME CABECA kg",
+        "quantity": 1.48,
+        "unit": "KG",
+        "unitPrice": 3.98,
+        "totalPrice": 5.89
+      },
+      {
+        "itemIndex": 64,
+        "code": "64",
+        "description": "TOMATE ANDREA kg",
+        "quantity": 0.694,
+        "unit": "KG",
+        "unitPrice": 17.98,
+        "totalPrice": 12.48
+      },
+      {
+        "itemIndex": 65,
+        "code": "65",
+        "description": "MARACUJA AZEDO kg",
+        "quantity": 0.374,
+        "unit": "KG",
+        "unitPrice": 14.98,
+        "totalPrice": 5.6
+      },
+      {
+        "itemIndex": 66,
+        "code": "66",
+        "description": "ALFACE CROCANTE HIDROP HIDRO SABOR",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 4.98,
+        "totalPrice": 4.98
+      },
+      {
+        "itemIndex": 67,
+        "code": "67",
+        "description": "ALFACE CROCANTE HIDROP HIDRO SABOR",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 4.98,
+        "totalPrice": 4.98
+      },
+      {
+        "itemIndex": 68,
+        "code": "68",
+        "description": "CHUCHU kg",
+        "quantity": 0.932,
+        "unit": "KG",
+        "unitPrice": 4.95,
+        "totalPrice": 4.61
+      },
+      {
+        "itemIndex": 69,
+        "code": "69",
+        "description": "MAMAO HAWAI kg",
+        "quantity": 1.008,
+        "unit": "KG",
+        "unitPrice": 6.99,
+        "totalPrice": 7.05
+      },
+      {
+        "itemIndex": 70,
+        "code": "70",
+        "description": "ABOBORA TIU kg",
+        "quantity": 2.338,
+        "unit": "KG",
+        "unitPrice": 5.98,
+        "totalPrice": 13.98
+      },
+      {
+        "itemIndex": 71,
+        "code": "71",
+        "description": "ABACAXI PEROLA UN",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 6.98,
+        "totalPrice": 6.98
+      },
+      {
+        "itemIndex": 72,
+        "code": "72",
+        "description": "BATATA INGLEZA MONALIZA kg",
+        "quantity": 1.804,
+        "unit": "KG",
+        "unitPrice": 6.89,
+        "totalPrice": 12.43
+      },
+      {
+        "itemIndex": 73,
+        "code": "73",
+        "description": "PEPINO COMUM kg",
+        "quantity": 1.366,
+        "unit": "KG",
+        "unitPrice": 4.98,
+        "totalPrice": 6.8
+      },
+      {
+        "itemIndex": 74,
+        "code": "74",
+        "description": "CHICLE TRIDENT XSENSES PT 54G HORTELA",
+        "quantity": 1,
+        "unit": "PT",
+        "unitPrice": 12.98,
+        "totalPrice": 12.98
+      }
+    ]
+  },
+  {
+    "accessKey": "31261104641376029894650090000073921559511729",
+    "uf": "MG",
+    "rawQrUrl": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml?p=31261104641376029894650090000073921559511729|2|1|1|5C7537202C1ACD2DE053EF15139234CFDF612C47",
+    "sourceType": "sefaz",
+    "store": {
+      "cnpj": "04.641.376/0298-94",
+      "name": "SUPERMERCADOS BH COM. DE ALIMENTOS S.A",
+      "tradeName": "Supermercados Bh",
+      "address": "Rua Alexandre Henrique, 115 - Gloria - Belo Horizonte - MG",
+      "city": "Belo Horizonte",
+      "state": "MG"
+    },
+    "issuedAt": "2026-11-29T11:35:35",
+    "totalAmount": 328.4,
+    "discountAmount": 0,
+    "netAmount": 328.4,
+    "itemsCount": 14,
+    "paymentMethod": "Não informado",
+    "items": [
+      {
+        "itemIndex": 1,
+        "code": "1",
+        "description": "PERNIL SUINO RESFRIA",
+        "quantity": 3.084,
+        "unit": "KG",
+        "unitPrice": 15.98,
+        "totalPrice": 49.28
+      },
+      {
+        "itemIndex": 2,
+        "code": "2",
+        "description": "ACEM BOV MOIDO RESF",
+        "quantity": 3.3,
+        "unit": "KG",
+        "unitPrice": 39.98,
+        "totalPrice": 131.93
+      },
+      {
+        "itemIndex": 3,
+        "code": "3",
+        "description": "BANANA PRATA",
+        "quantity": 1.03,
+        "unit": "KG",
+        "unitPrice": 6.98,
+        "totalPrice": 7.19
+      },
+      {
+        "itemIndex": 4,
+        "code": "4",
+        "description": "IOG VDE CAM LACF 480",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 11.48,
+        "totalPrice": 11.48
+      },
+      {
+        "itemIndex": 5,
+        "code": "5",
+        "description": "IOG VDE CAM LACF 480",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 11.48,
+        "totalPrice": 11.48
+      },
+      {
+        "itemIndex": 6,
+        "code": "6",
+        "description": "LTE L V CAM Z LAC 1L",
+        "quantity": 6,
+        "unit": "TP",
+        "unitPrice": 6.48,
+        "totalPrice": 38.88
+      },
+      {
+        "itemIndex": 7,
+        "code": "7",
+        "description": "BEB ISOT JUNGLE 500",
+        "quantity": 1,
+        "unit": "FR",
+        "unitPrice": 5.78,
+        "totalPrice": 5.78
+      },
+      {
+        "itemIndex": 8,
+        "code": "8",
+        "description": "BEB ISOTON JUNG 500",
+        "quantity": 1,
+        "unit": "FR",
+        "unitPrice": 5.78,
+        "totalPrice": 5.78
+      },
+      {
+        "itemIndex": 9,
+        "code": "9",
+        "description": "BEB ISOT JUNG 500ML",
+        "quantity": 1,
+        "unit": "FR",
+        "unitPrice": 7.98,
+        "totalPrice": 7.98
+      },
+      {
+        "itemIndex": 10,
+        "code": "10",
+        "description": "BEB ISOTON JUNG 500",
+        "quantity": 1,
+        "unit": "FR",
+        "unitPrice": 5.78,
+        "totalPrice": 5.78
+      },
+      {
+        "itemIndex": 11,
+        "code": "11",
+        "description": "CH KIND 50G",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 10.98,
+        "totalPrice": 10.98
+      },
+      {
+        "itemIndex": 12,
+        "code": "12",
+        "description": "BEB LAC W ITAM 250",
+        "quantity": 1,
+        "unit": "TP",
+        "unitPrice": 5.98,
+        "totalPrice": 5.98
+      },
+      {
+        "itemIndex": 13,
+        "code": "13",
+        "description": "BEB LAC W ITAM 250",
+        "quantity": 1,
+        "unit": "TP",
+        "unitPrice": 5.98,
+        "totalPrice": 5.98
+      },
+      {
+        "itemIndex": 14,
+        "code": "14",
+        "description": "CABO IPHONE",
+        "quantity": 1,
+        "unit": "UN",
+        "unitPrice": 29.9,
+        "totalPrice": 29.9
+      }
+    ]
+  },
+  {
+    "accessKey": "31261103083231001680652180000189151954407660",
+    "uf": "MG",
+    "rawQrUrl": "https://portalsped.fazenda.mg.gov.br/portalnfce/sistema/qrcode.xhtml?p=31261103083231001680652180000189151954407660|2|1|1|5262055677E555B4756EE6050B0745C605F82EE9",
+    "sourceType": "sefaz",
+    "store": {
+      "cnpj": "03.083.231/0016-80",
+      "name": "(11)CEMA-CENTRAL MINEIRA ATACADISTA LTDA",
+      "tradeName": "Villefort",
+      "address": "Avenida Brigadeiro Eduardo Gomes, 2400 - Gloria - Belo Horizonte - MG",
+      "city": "Belo Horizonte",
+      "state": "MG"
+    },
+    "issuedAt": "2026-11-29T11:54:02",
+    "totalAmount": 54.14,
+    "discountAmount": 0,
+    "netAmount": 54.14,
+    "itemsCount": 5,
+    "paymentMethod": "Não informado",
+    "items": [
+      {
+        "itemIndex": 1,
+        "code": "1",
+        "description": "PEITO FGO CONG AVE NOVA ENV kg",
+        "quantity": 1.032,
+        "unit": "KG",
+        "unitPrice": 11.98,
+        "totalPrice": 12.36
+      },
+      {
+        "itemIndex": 2,
+        "code": "2",
+        "description": "PEITO FGO CONG AVE NOVA ENV kg",
+        "quantity": 1.164,
+        "unit": "KG",
+        "unitPrice": 11.98,
+        "totalPrice": 13.94
+      },
+      {
+        "itemIndex": 3,
+        "code": "3",
+        "description": "PEITO FGO CONG AVE NOVA ENV kg",
+        "quantity": 0.992,
+        "unit": "KG",
+        "unitPrice": 11.98,
+        "totalPrice": 11.88
+      },
+      {
+        "itemIndex": 4,
+        "code": "4",
+        "description": "FIGADO FGO CONG AVE NOVA 800G",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 3.98,
+        "totalPrice": 3.98
+      },
+      {
+        "itemIndex": 5,
+        "code": "5",
+        "description": "MOELA FGO CONG SEARA PC 1kg",
+        "quantity": 1,
+        "unit": "PC",
+        "unitPrice": 11.98,
+        "totalPrice": 11.98
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+node_modules/
+server/data/
+server/.env
+client/.env.production
+client/dist/
+client/android/app/build/
+client/android/.gradle/
+client/android/build/
+client/android/local.properties
+

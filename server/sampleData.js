@@ -1,0 +1,55 @@
+const DEMO_RECEIPTS = {
+  '35261112345678000190650010001234561000123456': {
+    accessKey: '35261112345678000190650010001234561000123456',
+    uf: 'SP',
+    store: {
+      cnpj: '12.345.678/0001-90',
+      name: 'SUPERMERCADO BOM PRECO LTDA',
+      tradeName: 'Supermercado Bom Preço',
+      address: 'Av. Paulista, 1500 - Bela Vista, São Paulo - SP',
+      city: 'São Paulo',
+      state: 'SP',
+    },
+    issuedAt: '2026-11-28T18:42:10',
+    totalAmount: 118.45,
+    discountAmount: 4.5,
+    netAmount: 113.95,
+    paymentMethod: 'Cartão de Crédito',
+    items: [
+      { code: '7891000100103', description: 'ARROZ TIO JOAO TIPO 1 5KG', quantity: 1, unit: 'UN', unitPrice: 28.9, totalPrice: 28.9 },
+      { code: '7896005800027', description: 'FEIJAO CARIOCA CAMIL 1KG', quantity: 2, unit: 'UN', unitPrice: 8.49, totalPrice: 16.98 },
+      { code: '7891000315507', description: 'LEITE INTEGRAL PIRACANJUBA 1L', quantity: 4, unit: 'UN', unitPrice: 5.29, totalPrice: 21.16 },
+      { code: '7891910000197', description: 'OLEO DE SOJA LIZA 900ML', quantity: 2, unit: 'UN', unitPrice: 7.45, totalPrice: 14.9 },
+      { code: '7894900011517', description: 'CAFE PILAO TRADICIONAL 500G', quantity: 1, unit: 'UN', unitPrice: 18.9, totalPrice: 18.9 },
+      { code: '7896005201053', description: 'BANANA PRATA KG', quantity: 1.45, unit: 'KG', unitPrice: 7.99, totalPrice: 11.59 },
+      { code: '7891150056824', description: 'DETERGENTE YPE NEUTRO 500ML', quantity: 2, unit: 'UN', unitPrice: 2.99, totalPrice: 5.98 },
+    ],
+  },
+  '35261198765432000111650020006543211000654321': {
+    accessKey: '35261198765432000111650020006543211000654321',
+    uf: 'SP',
+    store: {
+      cnpj: '98.765.432/0001-11',
+      name: 'ATACAREJO ECONOMIA PAULISTA S/A',
+      tradeName: 'Atacarejo Economia',
+      address: 'Rua da Consolação, 2200 - Consolação, São Paulo - SP',
+      city: 'São Paulo',
+      state: 'SP',
+    },
+    issuedAt: '2026-11-29T10:15:30',
+    totalAmount: 102.98,
+    discountAmount: 0,
+    netAmount: 102.98,
+    paymentMethod: 'Pix',
+    items: [
+      { code: '7891000100103', description: 'ARROZ TIO JOAO TIPO 1 5KG', quantity: 1, unit: 'UN', unitPrice: 26.5, totalPrice: 26.5 },
+      { code: '7896005800027', description: 'FEIJAO CARIOCA CAMIL 1KG', quantity: 2, unit: 'UN', unitPrice: 7.89, totalPrice: 15.78 },
+      { code: '7891000315507', description: 'LEITE INTEGRAL PIRACANJUBA 1L', quantity: 4, unit: 'UN', unitPrice: 4.99, totalPrice: 19.96 },
+      { code: '7894900011517', description: 'CAFE PILAO TRADICIONAL 500G', quantity: 1, unit: 'UN', unitPrice: 21.4, totalPrice: 21.4 },
+      { code: '7891024135501', description: 'ACUCAR REFINADO UNIAO 1KG', quantity: 2, unit: 'UN', unitPrice: 5.49, totalPrice: 10.98 },
+      { code: '7891150056824', description: 'DETERGENTE YPE NEUTRO 500ML', quantity: 3, unit: 'UN', unitPrice: 2.79, totalPrice: 8.37 },
+    ],
+  },
+};
+
+module.exports = { DEMO_RECEIPTS };
